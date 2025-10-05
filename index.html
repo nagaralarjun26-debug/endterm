@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nagaral Arjun | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: lightgray;
+      color: black;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: blue;
+      color: white;
+      padding: 20px 40px;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 6px gray;
+    }
+    header div:first-child h1 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+    header div:first-child p {
+      font-size: 1rem;
+      font-weight: 300;
+      opacity: 0.8;
+    }
+    .profile-pic img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+    }
+    nav {
+      background: white;
+      box-shadow: 0 2px 4px gray;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 20px;
+      font-weight: 600;
+      color: blue;
+      font-size: 1.1rem;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus {
+      background-color: blue;
+      color: white;
+    }
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    section h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2.5rem;
+      color: blue;
+    }
+    section p {
+      text-align: center;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      color: black;
+    }
+    .skills-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .skill-item {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px gray;
+      width: 150px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      cursor: default;
+    }
+    .skill-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px gray;
+    }
+    .skill-item img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 10px;
+      object-fit: contain;
+    }
+    .skill-item .skill-name {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: blue;
+    }
+    .projects-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+    .project-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px gray;
+      padding: 25px;
+      width: 320px;
+      transition: box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      box-shadow: 0 7px 15px gray;
+    }
+    .project-card h3 {
+      margin-bottom: 15px;
+      color: blue;
+    }
+    .project-card p {
+      color: black;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      background: transparent;
+    }
+    .contact-links a {
+      background: #ccc;
+      color: #444;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      box-shadow: none;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .contact-links a:hover,
+    .contact-links a:focus {
+      background-color: #bbb;
+      color: #333;
+      box-shadow: none;
+    }
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      nav a {
+        margin: 0;
+      }
+      .skills-container, .projects-container, .contact-links {
+        flex-direction: column;
+        gap: 25px;
+      }
+    }
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      section h1 {
+        font-size: 2rem;
+      }
+      .skill-item {
+        width: 120px;
+        padding: 15px;
+      }
+      .project-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Nagaral Arjun</h1>
+      <p>Web Developer | Programmer | Learner</p>
+    </div>
+    <div class="profile-pic">
+      <img src="images/WhatsApp Image 2025-10-04 at 13.56.42_6639e0c5.jpg" alt="Nagaral Arjun" />
+    </div>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h1>About</h1>
+    <p>
+      I am currently studying at Scaler School of Technology and pursuing my degree from BITS to graduate in 2029. I am a passionate learner and aspiring web developer, eager to grow skills, build creative projects, and embrace continuous learning.
+    </p>
+  </section>
+  <section id="skills">
+    <h1>Skills</h1>
+    <div class="skills-container">
+      <div class="skill-item">
+        <img src="images/html logo.jpg" alt="HTML Logo" />
+        <div class="skill-name">HTML</div>
+      </div>
+      <div class="skill-item">
+        <img src="images/css logo.jpg" alt="CSS Logo" />
+        <div class="skill-name">CSS</div>
+      </div>
+      <div class="skill-item">
+        <img src="images/js logo.jpg" alt="JavaScript Logo" />
+        <div class="skill-name">JavaScript</div>
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <h1>Projects</h1>
+    <div class="projects-container">
+      <div class="project-card">
+        <a href= "https://github.com/nagaralarjun26-debug/unit.html">
+        <h3>movie collection</h3>
+        <p>a favourite movie list in the starting days of my html journey</p>
+        </a>
+      </div>
+      <div class="project-card">
+        <a href="https://github.com/nagaralarjun26-debug/activity">
+        <h3>grid layout</h3>
+        <p>grid layout just by using basic css on grids</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h1>Contact</h1>
+    <div class="contact-links">
+      <a href="mailto:nagaralarjun26@gmail.com" aria-label="Send Email">Email</a>
+      <a href="https://github.com/nagaralarjun26-debug" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub</a>
+      <a href="https://www.linkedin.com/in/nagaral-arjun-bb90b8252/" target="_blank" rel="noopener" aria-label="LinkedIn Profile">LinkedIn</a>
+    </div>
+  </section>
+</body>
+</html>
